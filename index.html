@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pathfinder AI | Discover Your Career</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a class="logo" href="#">Pathfinder<span>AI</span></a>
+  <span class="nav-label">Your future, mapped.</span>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="eyebrow">YOUR PERSONAL CAREER COMPANION</p>
+    <h1>Don't know where to start?<br><span>Let's find your path.</span></h1>
+    <p>Discover technology careers that match your interests, understand the skills you need, and build a practical plan to get there.</p>
+  </section>
+
+  <section class="form-section">
+    <div class="section-heading">
+      <p class="eyebrow">STEP 01</p>
+      <h2>Tell us about yourself</h2>
+      <p>Your answers help us understand your starting point. You don't need to be good at coding or mathematics to begin.</p>
+    </div>
+
+    <form id="careerForm">
+
+      <div class="field">
+        <label for="name">Your name</label>
+        <input id="name" type="text" placeholder="Enter your name" required>
+      </div>
+
+      <div class="field">
+        <label for="education">Your education</label>
+        <select id="education" required>
+          <option value="">Select your education</option>
+          <option value="12th">Class 12th</option>
+          <option value="bca">BCA</option>
+          <option value="btech">B.Tech / B.E.</option>
+          <option value="bsc">B.Sc. Computer Science / IT</option>
+          <option value="other">Other undergraduate degree</option>
+          <option value="graduate">Graduate</option>
+          <option value="other-education">Other</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="level">How would you describe your current technology knowledge?</label>
+        <select id="level" required>
+          <option value="">Select your level</option>
+          <option value="beginner">Complete beginner</option>
+          <option value="basic">Know a few basics</option>
+          <option value="intermediate">Have some practical experience</option>
+          <option value="advanced">Already have good technical knowledge</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label>Which describes your career situation?</label>
+        <div class="choice-grid">
+          <label class="choice">
+            <input type="radio" name="mode" value="discover" checked>
+            <span>
+              <strong>I'm not sure yet</strong>
+              <small>I want to discover which technology career may suit me.</small>
+            </span>
+          </label>
+          <label class="choice">
+            <input type="radio" name="mode" value="goal">
+            <span>
+              <strong>I have a career goal</strong>
+              <small>I know what I want, but need guidance on the steps.</small>
+            </span>
+          </label>
+        </div>
+      </div>
+
+      <div class="field hidden" id="goalField">
+        <label for="goal">Which career do you want to pursue?</label>
+        <select id="goal">
+          <option value="">Choose your career goal</option>
+          <option value="software">Software Developer</option>
+          <option value="web">Web Developer</option>
+          <option value="app">App Developer</option>
+          <option value="data">Data Analyst</option>
+          <option value="scientist">Data Scientist</option>
+          <option value="ai">AI / Machine Learning Engineer</option>
+          <option value="security">Cybersecurity Analyst</option>
+          <option value="cloud">Cloud Engineer</option>
+          <option value="devops">DevOps Engineer</option>
+          <option value="design">UI/UX Designer</option>
+          <option value="game">Game Developer</option>
+          <option value="database">Database Administrator</option>
+          <option value="testing">Software Tester / QA Engineer</option>
+          <option value="network">Network Engineer</option>
+          <option value="robotics">Robotics / IoT Engineer</option>
+          <option value="product">Technical Product Manager</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label>What activities genuinely excite you? <span class="hint">Select all that apply</span></label>
+        <div class="check-grid">
+          <label><input type="checkbox" name="activities" value="problem"> Solving puzzles and problems</label>
+          <label><input type="checkbox" name="activities" value="data"> Finding patterns in information</label>
+          <label><input type="checkbox" name="activities" value="creative"> Creating designs and visuals</label>
+          <label><input type="checkbox" name="activities" value="building"> Building websites or applications</label>
+          <label><input type="checkbox" name="activities" value="security"> Understanding security and protection</label>
+          <label><input type="checkbox" name="activities" value="research"> Researching and discovering things</label>
+          <label><input type="checkbox" name="activities" value="hardware"> Working with machines and devices</label>
+          <label><input type="checkbox" name="activities" value="organising"> Planning and organising work</label>
+          <label><input type="checkbox" name="activities" value="communicating"> Explaining ideas and helping people</label>
+          <label><input type="checkbox" name="activities" value="automation"> Automating repetitive tasks</label>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Which type of work would you enjoy most?</label>
+        <select id="workStyle" required>
+          <option value="">Choose what sounds interesting</option>
+          <option value="coding">Writing code and building things</option>
+          <option value="analysis">Analysing information and finding answers</option>
+          <option value="creative">Creative and visual work</option>
+          <option value="investigation">Investigating and solving technical problems</option>
+          <option value="people">Working with people and understanding their needs</option>
+          <option value="hardware">Working with physical technology</option>
+          <option value="mixed">A mixture of different activities</option>
+          <option value="unsure">I haven't discovered that yet</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label>How comfortable are you with mathematics?</label>
+        <div class="choice-grid compact">
+          <label class="choice"><input type="radio" name="math" value="low" required><span>Not very comfortable</span></label>
+          <label class="choice"><input type="radio" name="math" value="medium"><span>Average / basic maths</span></label>
+          <label class="choice"><input type="radio" name="math" value="high"><span>Comfortable with maths</span></label>
+          <label class="choice"><input type="radio" name="math" value="veryhigh"><span>I enjoy advanced maths</span></label>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>How do you feel about solving logical problems?</label>
+        <select id="problemSolving" required>
+          <option value="">Select an answer</option>
+          <option value="beginner">I'm still learning how to approach problems</option>
+          <option value="developing">I can solve simple logical problems</option>
+          <option value="good">I enjoy challenging problems</option>
+          <option value="strong">I am confident with complex problem-solving</option>
+          <option value="unknown">I haven't explored this yet</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label>Which skills do you already have? <span class="hint">Select all that apply</span></label>
+        <div class="check-grid">
+          <label><input type="checkbox" name="skills" value="html"> HTML</label>
+          <label><input type="checkbox" name="skills" value="css"> CSS</label>
+          <label><input type="checkbox" name="skills" value="javascript"> JavaScript</label>
+          <label><input type="checkbox" name="skills" value="python"> Python</label>
+          <label><input type="checkbox" name="skills" value="c"> C / C++</label>
+          <label><input type="checkbox" name="skills" value="java"> Java</label>
+          <label><input type="checkbox" name="skills" value="sql"> SQL</label>
+          <label><input type="checkbox" name="skills" value="excel"> Excel</label>
+          <label><input type="checkbox" name="skills" value="design"> Design tools</label>
+          <label><input type="checkbox" name="skills" value="communication"> Communication</label>
+          <label><input type="checkbox" name="skills" value="linux"> Linux basics</label>
+          <label><input type="checkbox" name="skills" value="none"> None yet</label>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="hours">How much time can you dedicate to learning each week?</label>
+        <select id="hours" required>
+          <option value="">Choose your available time</option>
+          <option value="3">1–3 hours</option>
+          <option value="6">4–6 hours</option>
+          <option value="10">7–10 hours</option>
+          <option value="15">More than 10 hours</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="goalDescription">Anything else we should know? <span class="hint">Optional</span></label>
+        <textarea id="goalDescription" rows="3" placeholder="Tell us about your interests, expectations, doubts or long-term goals..."></textarea>
+      </div>
+
+      <button type="submit" class="primary-btn">Discover My Career Path <span>→</span></button>
+    </form>
+  </section>
+
+  <section id="results" class="results-section hidden">
+    <div class="section-heading">
+      <p class="eyebrow">YOUR PERSONAL REPORT</p>
+      <h2 id="reportTitle">Your career roadmap</h2>
+      <p id="reportIntro"></p>
+    </div>
+    <div id="reportContent"></div>
+    <button class="secondary-btn" onclick="window.print()">Save Report as PDF</button>
+    <button class="text-btn" onclick="window.location.reload()">Start a New Assessment</button>
+  </section>
+</main>
+
+<footer>
+  <p>Pathfinder AI · Discover. Learn. Build. Grow.</p>
+  <small>Career suggestions are guidance, not guarantees. Your interests and goals can evolve.</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
