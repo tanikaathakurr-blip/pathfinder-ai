@@ -47,7 +47,7 @@ Our goal is to make career exploration easier and more accessible for students, 
 
 ## 🎥 Project Demonstration
 
-Demo video: Add your Google Drive video link here after recording.
+Demo video: https://drive.google.com/file/d/1ipb9_9NVi21PmqzNJKj2BWu5fNEbyELN/view?usp=sharing
 
 ## 👩‍💻 Project Information
 
